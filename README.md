@@ -22,6 +22,7 @@ Python & Data Science réalisés sur Google Colab.
 | [TD7](td07_enonce.ipynb) | Sujet du TD7 | :white_check_mark: |
 | [TD8](td08_enonce.ipynb) | Sujet du TD8 | :white_check_mark: |
 | [TD10](td10_enonce.ipynb) | Sujet du TD10 | :white_check_mark: |
+| [TD11](td11_enonce.ipynb) | Sujet du TD11 | :white_check_mark: |
 ## Crédits
 
 Cours de M. Guéry — Faculté d'Économie, UPJV
